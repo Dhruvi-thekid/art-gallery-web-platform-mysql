@@ -1,0 +1,73 @@
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+  }
+  
+  .registration-container {
+    width: 950px;
+    height: 500px;
+    padding: 20px;
+    background-color: #DCDCDC; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+  }
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .btn-primary {
+    width: 100%;
+    padding: 10px;
+    background-color: #76a5b4;
+    border: none;
+    color: #f1efef;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .btn-primary:hover {
+    background-color: #659cb4;
+  }
+
+  body {
+    background-image: url('https://static.vecteezy.com/system/resources/previews/011/254/322/non_2x/abstract-wavy-liquid-marble-ink-blue-white-golden-background-design-artistic-hand-drawn-fluid-wave-marbling-texture-backdrop-surface-wallpaper-design-vector.jpg');
+  }
+
+  input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+.message-container {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #f0f0f0;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+}
+.home-button {
+  margin-top: 20px;
+}

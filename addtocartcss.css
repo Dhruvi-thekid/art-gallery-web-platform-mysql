@@ -1,0 +1,24 @@
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  th {
+    background-color: #C0C0C0; 
+    text-align: left;
+    padding: 8px;
+  }
+  tr:nth-child(even) {
+    background-color: #F5F5F5; 
+  }
+  
+  td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd; 
+  }
+  
+  td:last-child {
+    border-bottom: none;
+  }
+  
